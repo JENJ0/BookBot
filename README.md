@@ -17,7 +17,7 @@ It is a port of a Python program of mine, written to learn C# and .NET.
 ## Usage
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/BookBot.git
+git clone https://github.com/JENJ0/BookBot.git
 cd BookBot/BookBot
 dotnet run -- books/frankenstein.txt
 ```
